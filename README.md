@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Conductor Quantum is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.conductorquantum.com
+Conductor Quantum develops a quantum superintelligence platform that enables researchers and engineers to design, simulate, and control quantum hardware across a range of qubit technologies, including superconducting, spin, and topological qubits. The company provides software tools for quantum computing, machine learning, and automation, aiming to accelerate the development of scalable quantum computers.
+
+**Areas:** Company · Quantum Computing · Superintelligence · Software Platform · Research Tools
+
+## Conductor Quantum on APIs.io
+
+Everything profiled for Conductor Quantum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conductor-quantum/](https://apis.io/providers/conductor-quantum/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Conductor Quantum Control API](https://apis.io/apis/conductor-quantum/conductor-quantum-control-api/) — Control API for managing labs, experiments, jobs, and quantum resources. Requires an API token (Bearer) for authentication.
+- [Conductor Quantum API](https://apis.io/apis/conductor-quantum/conductor-quantum-api/) — Conductor Quantum API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Conductor Quantum Webhooks](https://apis.io/asyncapis/conductor-quantum/conductor-quantum-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1JobsJobidResponse](https://apis.io/schemas/conductor-quantum/conductor-quantum-get-api-v1-jobs-jobid-response/)
+- [GetV0ModelsModelResponse](https://apis.io/schemas/conductor-quantum/conductor-quantum-get-v0-models-model-response/)
+- [PostApiV1LabsLabidJobsRequest](https://apis.io/schemas/conductor-quantum/conductor-quantum-post-api-v1-labs-labid-jobs-request/)
+- [PostV0CodaAgentsRequest](https://apis.io/schemas/conductor-quantum/conductor-quantum-post-v0-coda-agents-request/)
+- [PostV0CodaQpusRequest](https://apis.io/schemas/conductor-quantum/conductor-quantum-post-v0-coda-qpus-request/)
+- [PostV0CodaToolsSimulateResponse](https://apis.io/schemas/conductor-quantum/conductor-quantum-post-v0-coda-tools-simulate-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Conductor Quantum Context](https://apis.io/jsonld/conductor-quantum/conductor-quantum-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Conductor Quantum API Rules](https://apis.io/rules/conductor-quantum/conductor-quantum-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Conductor Quantum Authentication](https://apis.io/security/conductor-quantum/conductor-quantum-authentication/)
+- [Conductor Quantum Domain Security](https://apis.io/security/conductor-quantum/conductor-quantum-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.conductorquantum.com)
+- [Documentation](https://docs.conductorquantum.com/)
+- [Getting started](https://docs.conductorquantum.com/control/onboarding)
+- [API reference](https://docs.conductorquantum.com/api-reference/control/labs/list)
+- [Changelog](https://docs.conductorquantum.com/changelog)
+- [Blog](https://blog.conductorquantum.com/)
+- [Terms of service](https://www.conductorquantum.com/terms)
+- [Privacy policy](https://www.conductorquantum.com/privacy)
+- [GitHub](https://github.com/conductorquantum)
+
+## API Evangelist rating
+
+**Kin Score 50.9** — developing · rubric 0.35.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 57.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 41.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/conductor-quantum/](https://apis.io/providers/conductor-quantum/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Conductor Quantum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/conductor-quantum/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
